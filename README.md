@@ -75,7 +75,7 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=ankita-suresh&theme=radical)
 
-<img src="https://raw.githubusercontent.com/ankita-suresh/ankita-suresh/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+
 
 
 ### Made by ANKITA © 2026
