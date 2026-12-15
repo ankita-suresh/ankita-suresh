@@ -76,10 +76,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankita-suresh&layout=compact&theme=radical&hide_border=true" height="165" alt="Top languages" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/12F7DE/ankita-suresh" alt="Contribution chart" width="100%" />
-</p>
-
 ---
 
 ### 📫 Let's Connect
