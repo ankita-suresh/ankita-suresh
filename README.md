@@ -72,12 +72,12 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ankita-suresh&show_icons=true&theme=radical&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ankita-suresh&show_icons=true&theme=radical&hide_border=true&hide_rank=true" height="165" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankita-suresh&layout=compact&theme=radical&hide_border=true" height="165" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="chart.svg" alt="Contribution chart" width="100%" />
+  <img src="https://ghchart.rshah.org/12F7DE/ankita-suresh" alt="Contribution chart" width="100%" />
 </p>
 
 ---
