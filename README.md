@@ -4,7 +4,7 @@
 &#x20; \<h1>
 &#x20;   \<img align="center" src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=12F7DE&width=435&lines=Hello+there!+My+name+is+Ankita.+%F0%9F%91%8B%F0%9F%A4%93](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&pause=1000\&color=12F7DE\&width=435\&lines=Hello+there!+My+name+is+Ankita.+%F0%9F%91%8B%F0%9F%A4%93)" alt="Typing SVG" />
 &#x20; \</h1>
-\</div>
+\</div> 
 
 \<p align="center">
 &#x20; Passionate software developer with a strong foundation in computer science. I enjoy building intuitive, user-friendly software solutions, from React front ends to Node.js backends with MySQL and Firebase. Always learning, always building.
