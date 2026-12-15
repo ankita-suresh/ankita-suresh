@@ -4,7 +4,7 @@
 &#x20; \<h1>
 &#x20;   \<img align="center" src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=12F7DE&width=435&lines=Hello+there!+My+name+is+Ankita.+%F0%9F%91%8B%F0%9F%A4%93](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&pause=1000\&color=12F7DE\&width=435\&lines=Hello+there!+My+name+is+Ankita.+%F0%9F%91%8B%F0%9F%A4%93)" alt="Typing SVG" />
 &#x20; \</h1>
-\</div> 
+\</div>
 
 \<p align="center">
 &#x20; Passionate software developer with a strong foundation in computer science. I enjoy building intuitive, user-friendly software solutions, from React front ends to Node.js backends with MySQL and Firebase. Always learning, always building.
@@ -31,27 +31,54 @@
 
 ### 📈 My GitHub Contributions
 
-\<p align="center">   \<img     src="[https://ghchart.rshah.org/12F7DE/ankita-suresh](https://ghchart.rshah.org/12F7DE/ankita-suresh)"     alt="Ankita's GitHub Contribution Calendar"     width="100%"   /> \</p>
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://ghchart.rshah.org/12F7DE/ankita-suresh](https://ghchart.rshah.org/12F7DE/ankita-suresh)"
+&#x20;   alt="Ankita's GitHub Contribution Calendar"
+&#x20;   width="100%"
+&#x20; />
+\</p>
 
 ---
 
 ### 🔥 My GitHub Streak
 
-\<p align="center">   \<img     src="[https://streak-stats.demolab.com?user=ankita-suresh&theme=radical&hide_border=true](https://streak-stats.demolab.com?user=ankita-suresh\&theme=radical\&hide_border=true)"     alt="GitHub Streak Stats"   /> \</p>
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://streak-stats.demolab.com?user=ankita-suresh&theme=radical&hide_border=true](https://streak-stats.demolab.com?user=ankita-suresh\&theme=radical\&hide_border=true)"
+&#x20;   alt="GitHub Streak Stats"
+&#x20; />
+\</p>
 
 ---
 
 ### 📊 GitHub Statistics
 
-\<p align="center">   \<img     src="[https://github-readme-stats.vercel.app/api?username=ankita-suresh&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=ankita-suresh\&show_icons=true\&theme=radical\&hide_border=true)"     height="165"     alt="GitHub Stats"   />   \<img     src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ankita-suresh&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ankita-suresh\&layout=compact\&theme=radical\&hide_border=true)"     height="165"     alt="Top Languages"   /> \</p>
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://github-readme-stats.vercel.app/api?username=ankita-suresh&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=ankita-suresh\&show_icons=true\&theme=radical\&hide_border=true)"
+&#x20;   height="165"
+&#x20;   alt="GitHub Stats"
+&#x20; />
+&#x20; \<img
+&#x20;   src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ankita-suresh&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ankita-suresh\&layout=compact\&theme=radical\&hide_border=true)"
+&#x20;   height="165"
+&#x20;   alt="Top Languages"
+&#x20; />
+\</p>
 
 ---
 
 ### 📫 How to Reach Me
 
-\<div id="badges" align="center">   \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-ID](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)">     \<img src="[https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn Badge" />   \</a>
+\<div id="badges" align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-ID](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn Badge" />
+&#x20; \</a>
 
-&#x20; \<a href="mailto\:YOUR-EMAIL\@example.com">     \<img src="[https://img.shields.io/badge/Mail-red?logo=gmail&logoColor=white&style=for-the-badge](https://img.shields.io/badge/Mail-red?logo=gmail\&logoColor=white\&style=for-the-badge)" alt="Gmail Badge" />   \</a>
+&#x20; \<a href="mailto\:YOUR-EMAIL\@example.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Mail-red?logo=gmail&logoColor=white&style=for-the-badge](https://img.shields.io/badge/Mail-red?logo=gmail\&logoColor=white\&style=for-the-badge)" alt="Gmail Badge" />
+&#x20; \</a>
 
 \<br>\<br>
 
