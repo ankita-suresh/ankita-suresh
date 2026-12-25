@@ -1,102 +1,219 @@
- <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=12F7DE&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Ankita+%F0%9F%91%8B;MS+Data+Science+%40+Indiana+University;Building+Software%2C+Data+%26+AI+Systems" alt="Typing introduction" />
+<div align="center">
 
-**Software Engineer · AI/ML · Data Engineering**
+<!-- TERMINAL HEADER -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=ankita%40github%3A~%24+whoami;Software+Engineer+%7C+AI%2FML+%7C+Data;Building+things+that+actually+work." alt="Terminal introduction" />
 
-I build software that turns ideas and data into practical solutions — from backend APIs and full-stack applications to machine learning systems and data pipelines.
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ankita-suresh)
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-00ff9c?style=flat-square&labelColor=101820" />
+<img src="https://img.shields.io/badge/LOCATION-BLOOMINGTON%2C_USA-00d9ff?style=flat-square&labelColor=101820" />
+<img src="https://img.shields.io/badge/GRADUATION-MAY_2027-bd93f9?style=flat-square&labelColor=101820" />
 
 </div>
 
 ---
 
-### 👩‍💻 About Me
+### `01` / WHOAMI
 
-- 🎓 Pursuing an **M.S. in Data Science** at Indiana University Bloomington (May 2027).
-- 🔬 Graduate Research Assistant at Indiana University, working on applied AI research.
-- 💼 Previously a Data Scientist at **TVS Electronics**, Chennai.
-- 🎓 B.Tech in Information Technology, Anna University.
-- 🚀 Interested in Software Engineering, AI/ML Infrastructure, and Data Engineering.
-- 🌱 Currently exploring scalable backend systems, LLM applications, and distributed data processing.
+```bash
+$ whoami
+ankita-suresh
+
+$ cat about.txt
+
+> MS Data Science @ Indiana University Bloomington
+> Graduate Research Assistant @ Indiana University
+> Former Data Scientist @ TVS Electronics
+> B.Tech Information Technology @ Anna University
+
+$ cat interests.txt
+
+> Software Engineering
+> AI / Machine Learning
+> Backend & Distributed Systems
+> Data Engineering
+> Building useful things with code
+```
 
 ---
 
-### ⚒️ Tech Stack
+### `02` / TECH_STACK
 
-<table align="center">
+```python
+class Ankita:
+
+    languages = [
+        "Python", "JavaScript", "TypeScript",
+        "SQL", "Bash", "HTML", "CSS"
+    ]
+
+    ai_ml = [
+        "PyTorch", "TensorFlow", "OpenCV",
+        "LLMs", "RAG", "vLLM"
+    ]
+
+    backend = [
+        "Node.js", "Express", "FastAPI",
+        "Kafka", "REST APIs"
+    ]
+
+    frontend = [
+        "React", "Angular", "Tailwind CSS",
+        "Bootstrap"
+    ]
+
+    databases = [
+        "MySQL", "PostgreSQL", "Redis",
+        "Firebase"
+    ]
+
+    cloud_devops = [
+        "AWS", "Azure", "GCP",
+        "Docker", "Linux", "Git"
+    ]
+```
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,express,fastapi,pytorch,tensorflow,mysql,postgres,redis,docker,aws,azure,gcp,linux,git&theme=dark&perline=9" alt="Technology stack"/>
+
+</div>
+
+---
+
+### `03` / EXPERIENCE
+
+<details>
+<summary><b>▶ Graduate Research Assistant — Indiana University</b></summary>
+
+Working on applied AI and research projects involving LLMs, document processing, and data analysis.
+
+</details>
+
+<details>
+<summary><b>▶ Junior Data Scientist — TVS Electronics</b></summary>
+
+- Developed PySpark and Azure forecasting workflows.
+- Processed 500K+ daily SKU events.
+- Improved forecasting accuracy from 44% to 87%.
+- Built SQL and Alteryx ETL workflows.
+- Worked on LLM-powered applications and automation.
+
+</details>
+
+---
+
+### `04` / FEATURED_PROJECTS
+
+```bash
+$ ls -la ~/projects
+```
+
+<table>
 <tr>
-<td align="right"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=python,js,ts,bash" alt="Python, JavaScript, TypeScript, Bash"/></td>
+<td width="50%" valign="top">
+
+<h3>📚 bookshop</h3>
+
+A responsive library application with a backend API.
+
+`React` `Node.js`
+
+<a href="https://github.com/ankita-suresh/bookshop">→ View repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🚗 car-rental-dashboard</h3>
+
+Dashboard application for a car rental service.
+
+`React` `Firebase`
+
+<a href="https://github.com/ankita-suresh/car-rental-dashboard">→ View repository</a>
+
+</td>
 </tr>
 <tr>
-<td align="right"><b>AI / ML</b></td>
-<td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="PyTorch, TensorFlow, OpenCV"/></td>
-</tr>
-<tr>
-<td align="right"><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,angular,tailwind,bootstrap" alt="React, Angular, Tailwind, Bootstrap"/></td>
-</tr>
-<tr>
-<td align="right"><b>Backend</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Node.js, Express, FastAPI"/></td>
-</tr>
-<tr>
-<td align="right"><b>Databases</b></td>
-<td><img src="https://skillicons.dev/icons?i=mysql,postgres,redis,firebase" alt="MySQL, PostgreSQL, Redis, Firebase"/></td>
-</tr>
-<tr>
-<td align="right"><b>Cloud & DevOps</b></td>
-<td><img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,linux" alt="AWS, Azure, GCP, Docker, Linux"/></td>
-</tr>
-<tr>
-<td align="right"><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Git, GitHub, VS Code, Postman, Figma"/></td>
+<td width="50%" valign="top">
+
+<h3>⚙️ backend-api</h3>
+
+Backend API powering a CRM application.
+
+`Node.js` `MySQL`
+
+<a href="https://github.com/ankita-suresh/backend-api">→ View repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🤝 crm</h3>
+
+Frontend application for customer relationship management.
+
+`React`
+
+<a href="https://github.com/ankita-suresh/crm">→ View repository</a>
+
+</td>
 </tr>
 </table>
 
 ---
 
-### 🚀 Featured Projects
+### `05` / GITHUB_ANALYTICS
 
-| Project | Description | Tech |
-|:---|:---|:---|
-| [📚 Bookshop](https://github.com/ankita-suresh/bookshop) | Responsive library application with a backend API | React, Node.js |
-| [🚗 Car Rental Dashboard](https://github.com/ankita-suresh/car-rental-dashboard) | Dashboard for managing a car rental service | React, Firebase |
-| [⚙️ Backend API](https://github.com/ankita-suresh/backend-api) | Backend API for a CRM application | Node.js, MySQL |
-| [🤝 CRM](https://github.com/ankita-suresh/crm) | Customer relationship management frontend | React |
-
----
-
-### 📊 GitHub Analytics
+```bash
+$ git status
+On branch main
+Your profile is looking good.
+```
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=ankita-suresh&show_icons=true&theme=radical&hide_border=true&hide_rank=true" alt="GitHub statistics"/>
+<a href="https://github.com/ankita-suresh">
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=ankita-suresh&show_icons=true&theme=chartreuse-dark&hide_border=true&hide_rank=true&bg_color=0D1117&title_color=00FF9C&icon_color=00D9FF&text_color=C9D1D9" alt="GitHub statistics"/>
+</a>
 
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ankita-suresh&layout=compact&theme=radical&hide_border=true" alt="Most used programming languages"/>
+<a href="https://github.com/ankita-suresh">
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ankita-suresh&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" alt="Top languages"/>
+</a>
 
-</div>
+<br/>
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=ankita-suresh&theme=radical&hide_border=true" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=ankita-suresh&theme=dark&hide_border=true&background=0D1117&ring=00FF9C&fire=00D9FF&currStreakLabel=00FF9C&sideLabels=C9D1D9&dates=777777" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-### 📫 Let's Connect
+### `06` / CONNECT
+
+```bash
+$ ./connect.sh
+```
 
 <div align="center">
 
+<a href="https://github.com/ankita-suresh">
+<img src="https://img.shields.io/badge/GitHub-00FF9C?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-00D9FF?style=for-the-badge&logo=linkedin&logoColor=black" />
 </a>
 <a href="mailto:YOUR-EMAIL@example.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-BD93F9?style=for-the-badge&logo=gmail&logoColor=black" />
 </a>
 
-</div>
+<br/><br/>
 
+```text
+------------------------------------------------
+  Thanks for visiting my corner of the internet.
+              Happy coding! :)
+------------------------------------------------
+```
+
+</div>
