@@ -1,101 +1,86 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=30&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=ANKITA+SURESH;ENGINEERING+THE+FUTURE;SOFTWARE+%2F+AI+%2F+DATA" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=34&duration=3000&pause=1000&color=C76D4A&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Ankita.;Engineer+by+curiosity.;Builder+by+passion." />
 
-<img src="https://img.shields.io/badge/NEURAL_NETWORK-ONLINE-00E5FF?style=for-the-badge&labelColor=110D24"/>
-<img src="https://img.shields.io/badge/LOCATION-BLOOMINGTON%2C_USA-FF4DCE?style=for-the-badge&labelColor=110D24"/>
+**SOFTWARE · DATA · ARTIFICIAL INTELLIGENCE**
+
+*Turning curious ideas into useful things.*
+
+[GitHub](https://github.com/ankita-suresh) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
 
 </div>
 
 ---
 
-## `01 // IDENTITY`
+## A little introduction
 
-> Building intelligent systems and software experiences that solve real problems.
+I'm Ankita, an MS Data Science student at Indiana University Bloomington.
 
-- 🎓 MS Data Science — Indiana University Bloomington
-- 🔬 Graduate Research Assistant — Indiana University
-- 💼 Former Junior Data Scientist — TVS Electronics
-- ⚡ Interested in AI/ML, Software Engineering & Data Engineering
+I enjoy working across the software development lifecycle — from designing interfaces and building backend systems to experimenting with machine learning and data pipelines.
 
-## `02 // TECHNOLOGY_MATRIX`
+### Currently
+
+| | |
+|:---|:---|
+| 🎓 Studying | MS Data Science, IU Bloomington |
+| 💼 Previously | Junior Data Scientist, TVS Electronics |
+| 🔬 Exploring | LLMs, AI systems, backend engineering |
+| 🎯 Interested in | Software, AI/ML, Data Engineering |
+| 📅 Graduation | May 2027 |
+
+---
+
+## My creative toolkit
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,fastapi,pytorch,opencv,mysql,postgres,redis,docker,aws,azure,gcp&theme=dark&perline=8"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,fastapi,pytorch,mysql,postgres,docker,aws,azure,git&theme=light&perline=7"/>
 
 </div>
 
-## `03 // MISSION_DATABASE`
+## Things I've built
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01 — Bookshop
 
-### <span>01. BOOKSHOP</span>
+A responsive library application with a Node.js backend.
 
-Responsive library application.
+`React` · `Node.js`
 
-`REACT` `NODE.JS`
+[Take a look →](https://github.com/ankita-suresh/bookshop)
 
-[ACCESS REPOSITORY →](https://github.com/ankita-suresh/bookshop)
+### 02 — Car Rental Dashboard
 
-</td>
-<td width="50%" valign="top">
+A dashboard application for a car rental service.
 
-### 02. CAR RENTAL
+`React` · `Firebase`
 
-Rental management dashboard.
+[Take a look →](https://github.com/ankita-suresh/car-rental-dashboard)
 
-`REACT` `FIREBASE`
+### 03 — Backend API
 
-[ACCESS REPOSITORY →](https://github.com/ankita-suresh/car-rental-dashboard)
+Backend API powering a CRM application.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+`Node.js` · `MySQL`
 
-### 03. BACKEND API
+[Take a look →](https://github.com/ankita-suresh/backend-api)
 
-CRM backend application.
+### 04 — CRM
 
-`NODE.JS` `MYSQL`
+A frontend for customer relationship management.
 
-[ACCESS REPOSITORY →](https://github.com/ankita-suresh/backend-api)
+`React`
 
-</td>
-<td width="50%" valign="top">
+[Take a look →](https://github.com/ankita-suresh/crm)
 
-### 04. CRM
-
-Customer management frontend.
-
-`REACT`
-
-[ACCESS REPOSITORY →](https://github.com/ankita-suresh/crm)
-
-</td>
-</tr>
-</table>
-
-## `04 // GITHUB_ACTIVITY`
+---
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ankita-suresh&theme=dark&hide_border=true&background=110D24&ring=00E5FF&fire=FF4DCE&currStreakLabel=00E5FF"/>
+### Thanks for stopping by!
 
-</div>
+*Keep learning. Keep building. Stay curious.*
 
-## `05 // ESTABLISH_CONNECTION`
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ankita-suresh)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-FF4DCE?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
-[![Email](https://img.shields.io/badge/EMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=black)](mailto:YOUR-EMAIL@example.com)
-
-**END OF TRANSMISSION // 2026**
+[![GitHub](https://img.shields.io/badge/Explore_my_GitHub-24292F?style=for-the-badge&logo=github)](https://github.com/ankita-suresh)
 
 </div>
